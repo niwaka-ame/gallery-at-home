@@ -1,0 +1,9 @@
+<resources>
+    <style name="Gallery" parent="@android:style/Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">#101718</item>
+        <item name="android:colorAccent">#f1cb91</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

@@ -1,0 +1,7 @@
+* text=auto
+*.sh text eol=lf
+# Keep the CSV export's BOM and CRLF endings for spreadsheet readers.
+CREDITS.csv -text whitespace=cr-at-eol
+*.png binary
+*.jpg binary
+*.zip binary

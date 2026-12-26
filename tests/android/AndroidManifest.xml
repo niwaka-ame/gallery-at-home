@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.galleryathome.test">
+    <uses-sdk android:minSdkVersion="23" android:targetSdkVersion="36" />
+    <application android:label="Gallery rendering test" />
+    <instrumentation android:name="org.galleryathome.tv.RenderCheck"
+        android:targetPackage="org.galleryathome.tv" />
+</manifest>
