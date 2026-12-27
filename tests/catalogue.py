@@ -56,6 +56,8 @@ apk = Path("build/Gallery-at-Home.apk")
 if apk.exists():
     with zipfile.ZipFile(apk) as package:
         assert package.testzip() is None
+        for name in ("LICENSE", "NOTICE"):
+            assert package.read(f"assets/{name}") == Path(name).read_bytes()
         for p in assets.rglob("*"):
             if p.is_file():
                 assert package.read(p.relative_to(assets.parent).as_posix()) == p.read_bytes()

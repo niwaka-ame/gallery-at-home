@@ -66,11 +66,19 @@ The 50 rooms include *Windows and letters*, *Painting in Japan*, *Monet and the 
 
 The other collections come from The Metropolitan Museum of Art, the Cleveland Museum of Art, the Rijksmuseum, the Städel Museum, Birmingham Museums, the Art Institute of Chicago, the National Gallery of Denmark, The National Museum in Oslo, Nationalmuseum in Stockholm and the Finnish National Gallery.
 
-## Privacy and credits
+## Privacy
 
 No account, advertising or analytics. Favourites and settings stay on the TV. Image requests identify the app by name, version and public project URL. The same identifier is used on every TV running that version.
 
-Gallery at Home is an independent, non-commercial project. The [MIT licence](LICENSE) covers the original software. Artworks, reproductions and imported records have separate terms. [CREDITS.csv](CREDITS.csv) lists each source, credit line, recorded rights and changes. On the TV, choose **OK → Credits and sources**.
+## Software licence
+
+The original application code, build scripts, tools and tests are licensed under the [GNU General Public License, version 3 only](LICENSE) (`GPL-3.0-only`). See [NOTICE](NOTICE) for copyright and scope.
+
+The [v1.2.1 pre-release](https://github.com/niwaka-ame/gallery-at-home/blob/v1.2.1/LICENSE) predates this change and retains its original MIT licence.
+
+## Artwork credits
+
+Gallery at Home is an independent, non-commercial project. Artworks, reproductions and imported catalogue records retain their own terms. [CREDITS.csv](CREDITS.csv) lists each source, credit line, recorded rights and changes. On the TV, choose **OK → Credits and sources**.
 
 The catalogue records 626 CC0 images, 724 public-domain designations and 100 CC BY 4.0 images. Please keep the linked credits, photographer names, licence notices and descriptions of changes with any images you reuse.
 

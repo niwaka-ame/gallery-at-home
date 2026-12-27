@@ -27,6 +27,7 @@ cp -R "$SRC/assets/." "$OUT/assets/"
 for archive in "$PWD"/artwork/thumbnails/*.zip; do
   (cd "$OUT/assets" && jar xf "$archive")
 done
+cp LICENSE NOTICE "$OUT/assets/"
 "$TOOLS/aapt2" compile --dir "$SRC/res" -o "$OUT/res.zip"
 "$TOOLS/aapt2" link -o "$OUT/raw.apk" -I "$PLATFORM" --manifest "$SRC/AndroidManifest.xml" \
   --java "$OUT/java" -A "$OUT/assets" -0 webp -0 jpg "$OUT/res.zip"
