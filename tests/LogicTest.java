@@ -3,12 +3,19 @@ import java.io.*;
 import java.net.URL;
 import java.nio.file.Files;
 import java.util.*;
+import javax.xml.parsers.DocumentBuilderFactory;
 
 public final class LogicTest {
     static void check(boolean yes) {
         if (!yes) throw new AssertionError();
     }
     public static void main(String[] args) throws Exception {
+        String version = DocumentBuilderFactory.newInstance().newDocumentBuilder()
+                .parse(new File("app/src/main/AndroidManifest.xml"))
+                .getDocumentElement().getAttribute("android:versionName");
+        check(!version.isEmpty() && ImageDisk.USER_AGENT.startsWith("GalleryAtHomeTV/" + version + " "));
+        check(ImageDisk.USER_AGENT.contains("https://github.com/niwaka-ame/gallery-at-home"));
+        check(ImageDisk.USER_AGENT.matches("[ -~]+"));
         for (int count : new int[] {1, 2, 3, 30, 1450})
             for (int order = 0; order < 3; order++) {
                 List<String> ids = new ArrayList<>();

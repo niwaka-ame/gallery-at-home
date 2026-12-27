@@ -97,7 +97,7 @@ python3 tools/credits.py
 
 A fork can supply its own `GALLERY_KEYSTORE`, `GALLERY_ALIAS` and `GALLERY_PASSWORD` to the default build. Keep private credentials outside the repository.
 
-For an official release, increment the version code in the manifest and keep the same application ID. The release command checks the certificate against the public fingerprint below. The signing material stays with the maintainer.
+For an official release, increment the version code, update the version name in the manifest and set the same version in `ImageDisk.USER_AGENT`. Keep the application ID unchanged. The release command checks the certificate against the public fingerprint below. The signing material stays with the maintainer.
 
 ```sh
 bash build.sh --release /private/path/keystore.p12 /private/path/password.txt

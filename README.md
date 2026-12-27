@@ -20,7 +20,7 @@ Each painting comes with a short note on what to look for, a link to the museum 
 
 ## Get started
 
-Gallery at Home 1.2 runs on Android TV and Google TV devices with Android 6.0 or later. A directional pad, OK and Back are enough to explore the whole gallery.
+Gallery at Home 1.2.1 runs on Android TV and Google TV devices with Android 6.0 or later. A directional pad, OK and Back are enough to explore the whole gallery.
 
 - **Installing an APK?** Open it with a file manager on the TV, or use ADB from a connected computer. The app appears in the TV launcher.
 - **Building from this repository?** Follow the [build guide](docs/BUILDING.md). The catalogue and all 1,450 thumbnails are included. No museum API keys are needed.
@@ -65,7 +65,7 @@ The other collections come from The Metropolitan Museum of Art, the Cleveland Mu
 
 ## Privacy and credits
 
-No account, advertising or analytics. Favourites and settings stay on the TV. The image providers receive the requests needed to display and prefetch paintings.
+No account, advertising or analytics. Favourites and settings stay on the TV. Image requests identify the app by name, version and public project URL. The same identifier is used on every TV running that version.
 
 Gallery at Home is an independent, non-commercial project. The [MIT licence](LICENSE) covers the original software. Artworks, reproductions and imported records have separate terms. [CREDITS.csv](CREDITS.csv) lists each source, credit line, recorded rights and changes. On the TV, choose **OK → Credits and sources**.
 

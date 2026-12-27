@@ -8,6 +8,10 @@ import java.util.concurrent.ConcurrentHashMap;
 
 /** A byte-limited LRU of completed, compressed files shared by display and look-ahead workers. */
 final class ImageDisk {
+    // A public contact for image providers, shared by all installations.
+    static final String USER_AGENT = "GalleryAtHomeTV/1.2.1 "
+            + "(https://github.com/niwaka-ame/gallery-at-home; Android TV; noncommercial art viewer)";
+
     interface Cancel {
         boolean cancelled();
     }
@@ -107,9 +111,7 @@ final class ImageDisk {
                 c.setInstanceFollowRedirects(false);
                 c.setConnectTimeout(7500);
                 c.setReadTimeout(14000);
-                c.setRequestProperty("User-Agent",
-                        "GalleryAtHomeTV/1.2 (Android TV; org.galleryathome.tv; noncommercial art "
-                        + "viewer)");
+                c.setRequestProperty("User-Agent", USER_AGENT);
                 c.setRequestProperty(
                         "Accept", "image/jpeg,image/webp,image/png,image/*;q=0.9,*/*;q=0.5");
                 int status = c.getResponseCode();
