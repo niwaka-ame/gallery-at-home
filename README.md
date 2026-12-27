@@ -2,6 +2,8 @@
 
 Explore **1,450 paintings from 12 museums** on Android TV. Pick a room with your remote, settle in for a slideshow, or pause to follow a brushstroke up close.
 
+**[Download the Android TV APK](https://github.com/niwaka-ame/gallery-at-home/releases/download/v1.2.1/Gallery-at-Home-1.2.1.apk)** · [v1.2.1 pre-release notes](https://github.com/niwaka-ame/gallery-at-home/releases/tag/v1.2.1) · [SHA-256 checksum](https://github.com/niwaka-ame/gallery-at-home/releases/download/v1.2.1/Gallery-at-Home-1.2.1.apk.sha256)
+
 ![Gallery at Home on Android TV, with Monet’s The Cliff Walk at Pourville above the first five rooms](docs/home.png)
 
 [Get started](#get-started) · [Remote controls](#remote-controls) · [Picture quality](#picture-quality) · [Build and test](docs/BUILDING.md) · [Artwork credits](CREDITS.csv)
@@ -22,7 +24,8 @@ Each painting comes with a short note on what to look for, a link to the museum 
 
 Gallery at Home 1.2.1 runs on Android TV and Google TV devices with Android 6.0 or later. A directional pad, OK and Back are enough to explore the whole gallery.
 
-- **Installing an APK?** Open it with a file manager on the TV, or use ADB from a connected computer. The app appears in the TV launcher.
+- **First visit** — Download the APK above and open it with a file manager on the TV, or use ADB from a connected computer. The app appears in the TV launcher.
+- **Updating from a signed 1.1 or 1.2 installation?** Install the APK over the existing app to keep your favourites and settings.
 - **Building from this repository?** Follow the [build guide](docs/BUILDING.md). The catalogue and all 1,450 thumbnails are included. No museum API keys are needed.
 
 The app stays awake during autoplay. Leaving it pauses playback. It runs as a regular TV app and leaves your system screensaver settings alone.
